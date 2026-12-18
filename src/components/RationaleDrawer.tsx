@@ -26,6 +26,11 @@ const RATIONALE = [
 
 const APPLICANT_LINKS = [
   {
+    label: 'Loom walkthrough',
+    value: 'loom.com/share/55164189529a...',
+    href: 'https://www.loom.com/share/55164189529a4a7398b8d1b3d27a3888',
+  },
+  {
     label: 'GitHub repo',
     value: 'Dilshad-shaik-14/ampliflow-sequence-concept',
     href: 'https://github.com/Dilshad-shaik-14/ampliflow-sequence-concept',
