@@ -26,9 +26,9 @@ const RATIONALE = [
 
 const APPLICANT_LINKS = [
   {
-    label: 'GitHub',
-    value: 'github.com/Dilshad-shaik-14',
-    href: 'https://github.com/Dilshad-shaik-14',
+    label: 'GitHub repo',
+    value: 'Dilshad-shaik-14/ampliflow-sequence-concept',
+    href: 'https://github.com/Dilshad-shaik-14/ampliflow-sequence-concept',
   },
   {
     label: 'LinkedIn',
